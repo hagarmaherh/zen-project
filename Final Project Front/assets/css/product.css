@@ -1,0 +1,367 @@
+/* ================= GLOBAL SETTINGS ================= */
+:root {
+    /* color variables */
+    --primary-green: #083c2a;
+    --text-main: #333333;
+    --text-muted: #777777;
+    --border-color: #eaeaea;
+    --bg-light: #fafafa;
+    --white: #ffffff;
+    --hover: #eee;
+    --checkboxlabelclr: #444;
+    /* لون الكلام بتاع التشيك بوكس  */
+    /* font*/
+    --main-font: 'Inter', 'Poppins', Arial, sans-serif;
+}
+
+
+/* ================= CONTAINER ================= */
+
+.container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0px 20px;
+    padding-top: 90px;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+    width: 260px;
+    background: var(--white);
+    padding: 20px;
+    padding-bottom: 40px;
+    border-radius: 10px;
+    margin-right: 30px;
+}
+
+.filter-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.clear-btn {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    background: transparent;
+    border: 1px solid var(--primary-green);
+    color: var(--primary-green);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clear-btn:hover {
+    background: var(--primary-green);
+    color: white;
+}
+
+.filter-section {
+    margin-bottom: 35px;
+}
+
+.filter-section h4 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.sidebar hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid var(--hover);
+}
+
+/* Checkboxes */
+.check {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: var(--checkboxlabelclr);
+    cursor: pointer;
+}
+
+.check input {
+    width: 14px;
+    height: 14px;
+    accent-color: var(--primary-green);
+}
+
+/* ================= SEARCH ================= */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 6px 10px;
+    margin-bottom: 15px;
+    background: var(--bg-light);
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    flex: 1;
+    background: transparent;
+}
+
+.search-box:hover {
+    border-color: var(--primary-green);
+    background: var(--white);
+}
+
+/* ================= PRICE ================= */
+
+.price-inputs {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-box label {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.input-box input {
+    width: 80px;
+    height: 34px;
+    padding: 6px 8px;
+    font-size: 13px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--bg-light);
+
+    transition: 0.2s;
+}
+
+.input-box input:hover {
+    border-color: var(--primary-green);
+    background: var(--white);
+}
+
+.input-box input:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    background: var(--white);
+    box-shadow: 0 0 0 2px rgba(8, 60, 42, 0.15);
+}
+
+.price-inputs span {
+    font-size: 14px;
+    color: #777;
+    padding-bottom: 6px;
+}
+
+.price-range {
+    margin-top: 15px;
+}
+
+.price-range label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    cursor: pointer;
+    font-size: 13px;
+
+    margin-bottom: 10px;
+}
+
+/* ================= MAIN  ================= */
+
+.main {
+    flex: 1;
+    padding: 20px;
+    padding-bottom: 40px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+
+.top-bar h2 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.top-bar select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#filtersCount {
+    background: var(--primary-green);
+    color: var(--white);
+    padding: 1px 5px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    margin-left: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    height: 18px;
+}
+
+/* ================= PRODUCTS GRID ================= */
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.card {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h4 {
+    font-size: 15px;
+    margin: 10px;
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.card p {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 10px 15px;
+    color: var(--text-main);
+}
+
+/* ================= PAGINATION ================= */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.pagination button {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    background: var(--white);
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.pagination button.active {
+    background: var(--primary-green);
+    color: var(--white);
+    border: none;
+}
+
+.pagination button:hover {
+    background: var(--hover);
+    color: var(--text-main);
+}
+
+
+/* ================= RESPONSIVE SETTINGS ================= */
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding-top: 80px;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin-right: 0;
+        padding: 15px;
+        background: #fff;
+        border: 1px solid var(--border-color);
+    }
+
+    .filter-section {
+        width: 100% !important; /* تأخذ العرض كامل */
+        margin-bottom: 5px;
+        border-bottom: 1px solid var(--hover);
+        padding-bottom: 10px;
+    }
+
+    .filter-section h4 {
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0;
+        margin-bottom: 0;
+        font-size: 16px;
+        color: var(--primary-green);
+    }
+
+    /* إضافة سهم جنب العنوان */
+    .filter-section h4::after {
+        content: '^'; /* سهم FontAwesome لأسفل */
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        font-size: 12px;
+        transition: 0.3s;
+    }
+
+    /* إخفاء المحتوى الافتراضي في الموبايل */
+    .filter-section .check, 
+    .filter-section .search-box, 
+    .filter-section .scents-list,
+    .filter-section .price-inputs,
+    .filter-section .price-range {
+        display: none;
+    }
+
+    /* إظهار المحتوى عند الضغط (Active) */
+    .filter-section.active .check,
+    .filter-section.active .search-box,
+    .filter-section.active .scents-list,
+    .filter-section.active .price-inputs,
+    .filter-section.active .price-range {
+        display: block;
+        margin-top: 15px;
+    }
+
+    /* تدوير السهم عند الفتح */
+    .filter-section.active h4::after {
+        transform: rotate(180deg);
+    }
+
+    .sidebar hr {
+        display: none;
+    }
+}

@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7f7;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.left {
+    width: 55%;
+    padding: 60px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo {
+  display: inline-flex;
+  margin-bottom: 40px;
+}
+.logo img {
+  height: 32px;
+  width: auto;
+  filter: brightness(0);
+}
+
+.logo span {
+    font-size: 20px;
+}
+
+.left h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.left p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #0c3b2e;
+    outline: none;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.options a {
+    color: #3b82f6;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.options a:hover {
+    text-decoration: underline;
+    opacity: 0.7;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    background: #0c3b2e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #145c45;
+    transform: translateY(-2px);
+}
+
+.divider {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    position: absolute;
+    width: 40%;
+    height: 1px;
+    background: #ddd;
+    top: 50%;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.divider span {
+    background: #f7f7f7;
+    padding: 0 10px;
+    color: #777;
+}
+
+.google {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.google img {
+    width: 20px;
+}
+
+.google:hover {
+    background: #f1f1f1;
+}
+
+.signup {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.signup a {
+    color: #3b82f6;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.signup a:hover {
+    text-decoration: underline;
+    opacity: 0.7;
+}
+
+.right {
+    width: 45%;
+    margin: 16px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    background: url('../images/signin.png') no-repeat center/cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 120px 60px;
+    color: white;
+}
+
+.overlay h2 {
+    font-size: 32px;
+    font-weight: 300;
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.5);
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    text-align: center;
+    min-width: 280px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.popup-content p {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 15px;
+}
+
+
+.popup-content button {
+    padding: 10px 22px;
+    background: #0c3b2e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+.popup-content button:hover {
+    background: #145c45;
+    transform: translateY(-2px);
+}
+
+
+.popup-content button:active {
+    transform: scale(0.95);
+}
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .right {
+        height: 300px;
+        margin: 0;
+        border-radius: 0;
+    }
+}

@@ -1,0 +1,86 @@
+/* ضبط الإعدادات العامة للملف */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ضبط الـ HTML والـ Body ليأخذ كامل الارتفاع */
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+/* ضبط الخط المستخدم Inter */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff; /* الخلفية البيضاء */
+    display: flex;
+    flex-direction: column; /* ترتيب العناصر تحت بعض (Header -> Content -> Footer) */
+     /* يضمن أن الصفحة دايماً واخدة طول الشاشة */
+}
+
+/* الجزء الرئيسي من الصفحة ( flex: 1 لملء الفراغ ) */
+.container-404 {
+    flex: 1; /* يخلي السكشن ده يمط نفسه عشان يملأ أي فراغ بين الهيدر والفوتر */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* توسيط رأسي للمحتوى بين الهيدر والفوتر */
+    align-items: center;     /* توسيط أفقي للمحتوى */
+    text-align: center;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    height: 100vh;
+    padding: 40px 20px; /* الـ Padding كما هو */
+}
+
+/* ضبط كلمة Oops! */
+.text-oops {
+    font-size: 32px;
+    font-weight: 500; /* Medium font weight */
+    color: #0d0c0c; /* لون أسود مائل للبني */
+    margin-bottom: 12px;
+}
+
+/* ضبط النص التوضيحي */
+.text-description {
+    font-size: 16px;
+    font-weight: 400; /* Regular font weight */
+    color: #666666; /* لون سكني غامق */
+    margin-bottom: 30px; /* مسافة تحت النص */
+    line-height: 1.5; /* لمنع تداخل النص في السطر الثاني */
+}
+
+/* زر العودة (Button) */
+.btn-go-back {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #083c2a; /* اللون الأخضر الغامق المميز لزين */
+    color: #ffffff; /* لون النص أبيض */
+    text-decoration: none; /* لمنع الخط تحت اللينك */
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px; /* دوران خفيف للحواف */
+    transition: background-color 0.3s ease; /* تأثير ناعم عند مرور الماوس */
+}
+
+/* تأثير عند مرور الماوس (Hover effect) */
+.btn-go-back:hover {
+    background-color: #0a4f36; /* تغيير اللون قليلاً عند مرور الماوس */
+}
+
+/* ضبط استجابة الصفحة Responsive للأجهزة الصغيرة */
+@media (max-width: 480px) {
+    .icon-section {
+        width: 120px;
+    }
+
+    .text-oops {
+        font-size: 28px;
+    }
+
+    .text-description {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Zen</title>
+  <link rel="stylesheet" href="./assets/css/shared.css">
+  <link rel="stylesheet" href="./assets/css/checkout.css">
+</head>
+<body class="light-header">
+<div id="header-placeholder"></div>
+<main class="checkout">
+  <section class="checkout__form">
+    
+    <div class="checkout__block">
+      <h2 class="checkout__title">Contact Information</h2>
+      <div class="checkout__input-group">
+        <input type="email" placeholder="Email address" class="input">
+        <a href="index.html" class="link-blue">Log out</a>
+      </div>
+    </div>
+
+    <div class="checkout__block">
+      <h2 class="checkout__title">Delivery</h2>
+      <select class="input" id="country-select">
+        <option value="">Select Country</option>
+        <option value="EG" data-code="+20">Egypt</option>
+        <option value="SA" data-code="+966">Saudi Arabia</option>
+        <option value="AE" data-code="+971">UAE</option>
+      </select>
+
+      <div class="checkout__grid">
+        <input type="text" placeholder="First Name" class="input" required>
+        <input type="text" placeholder="Last Name" class="input" required>
+      </div>
+
+      <input type="text" placeholder="Address" class="input" required>
+
+      <div class="checkout__grid">
+        <input type="text" placeholder="City" class="input" required>
+        <div class="phone-input-group">
+          <input type="text" id="country-code" class="input code-field" readonly value="+" required>
+          <input type="text" placeholder="Phone" class="input" required pattern="^1[0125][0-9]{8}$" maxlength="10">
+        </div>
+      </div>
+    </div>
+
+    <div class="checkout__block">
+      <h2 class="checkout__title">Shipping Method</h2>
+      <div class="shipping-option" data-fee="15">
+        <input type="radio" name="shipping" id="ship1" required>
+        <label for="ship1">Express Shipping</label>
+        <span>$15</span>
+      </div>
+      <div class="shipping-option shipping-option--active" data-fee="10">
+        <input type="radio" name="shipping" id="ship2" checked required>
+        <label for="ship2">Standard Shipping</label>
+        <span>$10</span>
+      </div>
+    </div>
+
+    <div class="checkout__block">
+      <h2 class="checkout__title">Payment Method</h2>
+      <select class="input" id="paymentMethod">
+        <option value="card">Credit / Debit Card</option>
+        <option value="wallet">Mobile Wallet (Vodafone, etc.)</option>
+        <option value="instapay">InstaPay</option>
+        <option value="cod">Cash on Delivery</option>
+      </select>
+
+      <div class="payment-details-box">
+        <div id="fields-card" class="payment-fields">
+          <input type="text" placeholder="Card Number" class="input" required>
+          <div class="checkout__grid">
+            <input type="text" placeholder="MM / YY" class="input" required>
+            <input type="text" placeholder="CVV" class="input" required>
+          </div>
+        </div>
+
+        <div id="fields-wallet" class="payment-fields" style="display:none;">
+          <div class="info-box">Please transfer the total to: <strong>010XXXXXXXX</strong></div>
+          <input type="text" placeholder="Enter your wallet number" class="input" required pattern="^01[0125][0-9]{8}$" maxlength="11">
+        </div>
+
+        <div id="fields-instapay" class="payment-fields" style="display:none;">
+          <div class="info-box">Send to InstaPay Address: <strong>Zen@instapay</strong></div>
+          <input type="email" placeholder="Your InstaPay Username" class="input" required>
+        </div>
+
+        <div id="fields-cod" class="payment-fields" style="display:none;">
+          <p class="input-hint">You will pay in cash when the order arrives at your door.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div class="checkout__block">
+      <h2 class="checkout__title">Billing Address</h2>
+      <div class="billing-options">
+        <label class="radio-label">
+          <input type="radio" name="billing" value="same" checked> Same as delivery address
+        </label>
+        <label class="radio-label">
+          <input type="radio" name="billing" value="other"> Use a different billing address
+        </label>
+      </div> -->
+      
+      <div id="other-address-fields" style="display:none; margin-top: 15px;">
+        <div class="checkout__grid">
+          <input type="text" placeholder="Street Address" class="input" required>
+          <input type="text" placeholder="Apartment (optional)" class="input" required>
+        </div>
+        <input type="text" placeholder="City" class="input" style="margin-top:10px" required>
+      </div>
+    </div>
+  </section>
+
+  <aside class="checkout__summary" id="summary-target">
+    </aside>
+</main>
+  <div id="footer-placeholder"></div>
+
+<script src="./assets/js/loader.js"></script>
+<script src="./assets/js/checkout.js"></script>
+</body>
+</html>

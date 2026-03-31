@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "name": "Blue Mountain Air Candle",
+    "price": 38,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "citrus",
+    "details": "This candle is crafted using premium natural soy wax to ensure a clean and long-lasting burn that can reach up to 40 hours. It is carefully hand-poured with attention to every detail to guarantee consistent quality in every piece. The scent is light, fresh, and inspired by mountain air, making it perfect for daily use without being overwhelming. The elegant jar design blends easily with modern and classic home decor styles. It is eco-friendly, safe for indoor use, and ideal for creating a calm and relaxing atmosphere in any space.",
+    "images": ["./assets/images/p1.png", "./assets/images/p2.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "Sara", "rate": 5, "comment": "I absolutely love this candle, the scent is fresh and calming and it fills the entire room quickly."},
+      {"name": "Ali", "rate": 4, "comment": "The smell is very clean and not too strong which is perfect for me. It burns evenly."},
+      {"name": "Mona", "rate": 5, "comment": "One of the best candles I've tried so far. The fragrance is unique and very refreshing."},
+      {"name": "Omar", "rate": 4, "comment": "Very nice candle overall, good quality and elegant design. Worth buying."}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Green Clover Candle",
+    "price": 32,
+    "rating": 4.6,
+    "category": "candles",
+    "scent": "basil",
+    "details": "This candle is designed to bring the feeling of nature into your home with its fresh green fragrance. Made from high-quality wax, it burns smoothly and evenly for long hours. The herbal scent creates a calming environment that helps reduce stress. Its stylish and reusable container adds a modern touch. Perfect for anyone who loves natural aromas.",
+    "images": ["./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "Mona", "rate": 5, "comment": "The scent is very natural and relaxing, it feels like being in a garden."},
+      {"name": "Hany", "rate": 4, "comment": "Nice candle with a soft herbal smell. It burns well and looks great."},
+      {"name": "Salma", "rate": 5, "comment": "I love how calming this candle is. The fragrance is perfect."},
+      {"name": "Youssef", "rate": 4, "comment": "Very good quality candle, simple and elegant design."}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Lavender Relax Candle",
+    "price": 30,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "lavender",
+    "details": "This candle is infused with natural lavender oils that are known for their relaxing properties. It helps improve sleep quality and creates a peaceful bedtime routine. The wax burns cleanly without producing smoke. Its soft scent makes it perfect for bedrooms. Designed to help you unwind and relax fully.",
+    "images": ["./assets/images/p3.png", "./assets/images/p4.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p2.png"],
+    "reviews": [
+      {"name": "Nada", "rate": 5, "comment": "Perfect for relaxing before sleep, very calming and soft."},
+      {"name": "Aya", "rate": 4, "comment": "Nice scent, helps me relax after work."},
+      {"name": "Karim", "rate": 5, "comment": "Great quality and amazing smell, very peaceful."},
+      {"name": "Laila", "rate": 5, "comment": "I really love this candle, perfect for night routine."}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "English Rose Candle",
+    "price": 45,
+    "rating": 4.1,
+    "category": "candles",
+    "scent": "berries",
+    "details": "This candle captures the elegance of blooming roses with a soft fragrance. It creates a warm and luxurious atmosphere in any room. The wax ensures a long burn time. Stylish design makes it perfect for decoration. Ideal for romantic or special moments.",
+    "images": ["./assets/images/p4.png", "./assets/images/p5.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p2.png"],
+    "reviews": [
+      {"name": "Aya", "rate": 4, "comment": "Soft and elegant scent, perfect for special moments."},
+      {"name": "Mona", "rate": 5, "comment": "Beautiful candle, very romantic fragrance."},
+      {"name": "Hagar", "rate": 5, "comment": "Gives a luxury feeling to the room."},
+      {"name": "Ali", "rate": 4, "comment": "Good quality and long lasting scent."}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Cedarwood Candle",
+    "price": 28,
+    "rating": 4.1,
+    "category": "candles",
+    "scent": "cedarwood",
+    "details": "This candle features a deep woody fragrance that creates a cozy atmosphere. Perfect for winter nights and relaxing evenings. The scent is strong but balanced. Burns slowly and evenly for extended use. Adds warmth to any space.",
+    "images": ["./assets/images/p5.png", "./assets/images/p6.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p2.png"],
+    "reviews": [
+      {"name": "Hany", "rate": 5, "comment": "Amazing woody scent, very warm."},
+      {"name": "Omar", "rate": 4, "comment": "Good candle, strong but nice smell."},
+      {"name": "Sara", "rate": 5, "comment": "Feels very natural and calming."},
+      {"name": "Mona", "rate": 4, "comment": "Nice product and good price."}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Vanilla Dream Candle",
+    "price": 25,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "anise",
+    "details": "A rich vanilla fragrance that brings comfort and warmth into your space. This candle is made using high-quality wax that burns evenly and lasts for long hours. The scent is soft, sweet, and not overwhelming, making it perfect for daily use. It creates a cozy and relaxing environment. The design is simple and elegant.",
+    "images": ["./assets/images/p6.png", "./assets/images/p16.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p2.png"],
+    "reviews": [
+      {"name": "Salma", "rate": 5, "comment": "Very sweet and cozy smell, I love using it at night."},
+      {"name": "Ali", "rate": 4, "comment": "Nice vanilla scent, soft and not too strong."},
+      {"name": "Mona", "rate": 5, "comment": "Perfect candle for relaxing, very comforting."},
+      {"name": "Omar", "rate": 4, "comment": "Good quality and long lasting burn."}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Ocean Breeze Candle",
+    "price": 35,
+    "rating": 3.8,
+    "category": "candles",
+    "scent": "citrus",
+    "details": "Inspired by the fresh sea air, this candle brings a cool and refreshing vibe into your home. It is perfect for creating a clean and airy atmosphere. The scent spreads quickly across the room and stays for a long time. Made from premium materials, it burns evenly without smoke. Ideal for summer days.",
+    "images": ["./assets/images/p7.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "Youssef", "rate": 4, "comment": "Very refreshing scent, feels like the sea."},
+      {"name": "Sara", "rate": 5, "comment": "Clean and fresh smell, love it."},
+      {"name": "Ali", "rate": 4, "comment": "Nice quality and good burn time."},
+      {"name": "Mona", "rate": 5, "comment": "Perfect for summer vibes."}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Lemon Fresh Candle",
+    "price": 27,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "lemon",
+    "details": "This candle delivers a bright and energetic lemon fragrance that instantly refreshes your space. It is ideal for kitchens and fresh environments as it helps eliminate unwanted odors. The clean burn ensures safety and long-lasting use. The scent is uplifting and gives a feeling of freshness all day long.",
+    "images": ["./assets/images/p8.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "Nada", "rate": 5, "comment": "Very bright and fresh smell, love it."},
+      {"name": "Omar", "rate": 4, "comment": "Nice citrus scent, very clean."},
+      {"name": "Ali", "rate": 5, "comment": "Perfect for kitchen use."},
+      {"name": "Mona", "rate": 4, "comment": "Good quality candle."}
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Strawberry Sweet Candle",
+    "price": 29,
+    "rating": 4.7,
+    "category": "candles",
+    "scent": "berries",
+    "details": "A fun and sweet strawberry fragrance that fills the room with a joyful atmosphere. This candle is perfect for casual and relaxing moments. It burns evenly and lasts for many hours. The scent is noticeable but not overwhelming. A great choice for those who love fruity aromas.",
+    "images": ["./assets/images/p9.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "Ali", "rate": 4, "comment": "Nice fruity smell, very enjoyable."},
+      {"name": "Sara", "rate": 5, "comment": "Sweet and fun scent."},
+      {"name": "Mona", "rate": 5, "comment": "I love strawberry candles."},
+      {"name": "Omar", "rate": 4, "comment": "Good burn and nice smell."}
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Mint Cool Candle",
+    "price": 26,
+    "rating": 4.1,
+    "category": "candles",
+    "scent": "basil",
+    "details": "This candle provides a refreshing minty aroma that helps cool and energize your space. It is ideal for hot weather and gives a clean and sharp scent. The wax burns evenly and lasts long. It is perfect for workspaces as it helps improve focus and mood.",
+    "images": ["./assets/images/p10.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "Mona", "rate": 5, "comment": "Very fresh and cool scent."},
+      {"name": "Ali", "rate": 4, "comment": "Nice mint smell."},
+      {"name": "Sara", "rate": 5, "comment": "Perfect for hot days."},
+      {"name": "Omar", "rate": 4, "comment": "Good quality candle."}
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Honey Candle",
+    "price": 30,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "anise",
+    "details": "This candle offers a smooth and sweet honey fragrance that creates a cozy and comforting atmosphere. It is made from high-quality wax to ensure a clean and long-lasting burn. The scent is warm and inviting, perfect for relaxing evenings.",
+    "images": ["./assets/images/p11.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "A", "rate": 5, "comment": "Very warm and sweet smell, I love it."},
+      {"name": "Sara", "rate": 4, "comment": "Nice and soft scent, perfect for evenings."},
+      {"name": "Ali", "rate": 5, "comment": "Feels cozy and relaxing."},
+      {"name": "Mona", "rate": 4, "comment": "Good quality candle and long lasting."}
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Coffee Candle",
+    "price": 34,
+    "rating": 4.9,
+    "category": "candles",
+    "scent": "cinnamon",
+    "details": "This candle features a rich coffee scent that feels like a cozy café experience at home. It is perfect for mornings or relaxing breaks. The fragrance is strong yet balanced, filling the space quickly. It burns evenly and lasts for many hours.",
+    "images": ["./assets/images/p12.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "B", "rate": 4, "comment": "Smells exactly like coffee, very nice."},
+      {"name": "Omar", "rate": 5, "comment": "Perfect for mornings, I love it."},
+      {"name": "Sara", "rate": 4, "comment": "Strong but pleasant smell."},
+      {"name": "Ali", "rate": 5, "comment": "Great quality and long burn."}
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Chocolate Candle",
+    "price": 33,
+    "rating": 4.5,
+    "category": "candles",
+    "scent": "cinnamon",
+    "details": "A delicious chocolate fragrance that creates a warm and cozy feeling. This candle is perfect for sweet scent lovers. It burns smoothly and evenly without smoke. The scent is rich but not overwhelming. Great for relaxing evenings.",
+    "images": ["./assets/images/p13.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "C", "rate": 5, "comment": "Yummy scent, feels like dessert."},
+      {"name": "Mona", "rate": 4, "comment": "Sweet and warm smell."},
+      {"name": "Ali", "rate": 5, "comment": "Very cozy and relaxing."},
+      {"name": "Sara", "rate": 4, "comment": "Nice candle overall."}
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Orange Candle",
+    "price": 28,
+    "rating": 4.3,
+    "category": "candles",
+    "scent": "citrus",
+    "details": "This candle brings a fresh and energetic orange fragrance that instantly brightens your space. It is perfect for starting your day with positive energy. The scent is clean and refreshing. It burns evenly and lasts for long hours.",
+    "images": ["./assets/images/p14.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "D", "rate": 4, "comment": "Fresh and bright scent."},
+      {"name": "Sara", "rate": 5, "comment": "Very energizing and clean."},
+      {"name": "Ali", "rate": 4, "comment": "Nice citrus smell."},
+      {"name": "Mona", "rate": 5, "comment": "Perfect for daily use."}
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Apple Candle",
+    "price": 27,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "apple",
+    "details": "A crisp apple fragrance that feels fresh and natural. This candle is perfect for everyday use and creates a clean atmosphere. The scent is light and refreshing. It burns evenly and safely. A great option for subtle scents.",
+    "images": ["./assets/images/p15.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "E", "rate": 5, "comment": "Fresh apple smell, very nice."},
+      {"name": "Omar", "rate": 4, "comment": "Light and refreshing."},
+      {"name": "Sara", "rate": 5, "comment": "Perfect for daily use."},
+      {"name": "Ali", "rate": 4, "comment": "Good quality candle."}
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Pine Candle",
+    "price": 36,
+    "rating": 4.8,
+    "category": "diffusers",
+    "scent": "cedarwood",
+    "details": "Inspired by forest air, this candle brings nature indoors with a deep and refreshing pine scent. It creates a calm and peaceful environment. The burn time is long and stable. Ideal for nature lovers and quiet moments.",
+    "images": ["./assets/images/p16.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "F", "rate": 4, "comment": "Feels like nature, very relaxing."},
+      {"name": "Sara", "rate": 5, "comment": "Fresh and deep scent."},
+      {"name": "Ali", "rate": 4, "comment": "Nice quality candle."},
+      {"name": "Mona", "rate": 5, "comment": "Perfect for relaxing time."}
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Jasmine Candle",
+    "price": 31,
+    "rating": 4.8,
+    "category": "diffusers",
+    "scent": "lavender",
+    "details": "This candle features a soft floral jasmine fragrance that creates a calm and elegant atmosphere. It is perfect for evening relaxation and special moments. The scent spreads smoothly and lasts long. The design is simple and stylish.",
+    "images": ["./assets/images/p17.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "G", "rate": 5, "comment": "Very soft and elegant smell."},
+      {"name": "Mona", "rate": 4, "comment": "Nice floral scent."},
+      {"name": "Sara", "rate": 5, "comment": "Very relaxing."},
+      {"name": "Ali", "rate": 4, "comment": "Good quality."}
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Rosemary Candle",
+    "price": 29,
+    "rating": 4.5,
+    "category": "diffusers",
+    "scent": "basil",
+    "details": "A fresh herbal rosemary scent that helps improve focus and clarity. This candle is perfect for workspaces and study areas. The fragrance is clean and refreshing. It burns evenly and lasts for hours.",
+    "images": ["./assets/images/p18.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "H", "rate": 4, "comment": "Very fresh and clean smell."},
+      {"name": "Sara", "rate": 5, "comment": "Helps me focus."},
+      {"name": "Ali", "rate": 4, "comment": "Nice herbal scent."},
+      {"name": "Mona", "rate": 5, "comment": "Perfect for work."}
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Tea Candle",
+    "price": 25,
+    "rating": 4.8,
+    "category": "diffusers",
+    "scent": "bergamot",
+    "details": "A gentle tea fragrance that feels calm and soothing. This candle is perfect for relaxation and quiet moments. The scent is subtle and elegant. It burns cleanly and evenly. Ideal for reading or meditation.",
+    "images": ["./assets/images/p19.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "I", "rate": 5, "comment": "Very calming and soft."},
+      {"name": "Sara", "rate": 4, "comment": "Nice relaxing scent."},
+      {"name": "Ali", "rate": 5, "comment": "Perfect for evenings."},
+      {"name": "Mona", "rate": 4, "comment": "Good quality candle."}
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Bergamot Candle",
+    "price": 32,
+    "rating": 4.8,
+    "category": "diffusers",
+    "scent": "bergamot",
+    "details": "This candle combines citrus and floral notes to create a refreshing and clean fragrance. It is ideal for daily use and bright environments. The scent spreads quickly and lasts long. Burns evenly and safely.",
+    "images": ["./assets/images/p20.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "J", "rate": 4, "comment": "Fresh and clean smell."},
+      {"name": "Sara", "rate": 5, "comment": "Very refreshing."},
+      {"name": "Ali", "rate": 4, "comment": "Nice citrus scent."},
+      {"name": "Mona", "rate": 5, "comment": "Perfect for daily use."}
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Coconut Candle",
+    "price": 30,
+    "rating": 4.6,
+    "category": "spray",
+    "scent": "berries",
+    "details": "A sweet tropical coconut fragrance that brings summer vibes into your home. This candle creates a relaxing and warm atmosphere. The scent is smooth and noticeable. It burns evenly and lasts long.",
+    "images": ["./assets/images/p30.png", "./assets/images/p12.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "K", "rate": 5, "comment": "Feels like summer, love it."},
+      {"name": "Sara", "rate": 4, "comment": "Sweet and tropical."},
+      {"name": "Ali", "rate": 5, "comment": "Very relaxing scent."},
+      {"name": "Mona", "rate": 4, "comment": "Nice candle."}
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Peach Candle",
+    "price": 28,
+    "rating": 4.8,
+    "category": "spray",
+    "scent": "berries",
+    "details": "A juicy peach fragrance that feels light and sweet. This candle is perfect for casual and relaxing environments. The scent is soft and pleasant. It burns evenly and safely. Ideal for everyday use.",
+    "images": ["./assets/images/p22.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "L", "rate": 4, "comment": "Nice fruity scent."},
+      {"name": "Sara", "rate": 5, "comment": "Very sweet and light."},
+      {"name": "Ali", "rate": 4, "comment": "Good quality."},
+      {"name": "Mona", "rate": 5, "comment": "Perfect for daily use."}
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Grapes Candle",
+    "price": 29,
+    "rating": 4.3,
+    "category": "spray",
+    "scent": "berries",
+    "details": "A rich grape fragrance that is bold and slightly sweet. This candle fills the room quickly and creates a fun atmosphere. It burns smoothly and lasts long. Ideal for fruity scent lovers.",
+    "images": ["./assets/images/p23.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "M", "rate": 5, "comment": "Nice strong fruity smell."},
+      {"name": "Sara", "rate": 4, "comment": "Very enjoyable scent."},
+      {"name": "Ali", "rate": 5, "comment": "Great quality."},
+      {"name": "Mona", "rate": 4, "comment": "Good candle."}
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Fig Candle",
+    "price": 33,
+    "rating": 4.8,
+    "category": "spray",
+    "scent": "berries",
+    "details": "A unique fig fragrance that feels rich and elegant. This candle is perfect for modern spaces and calm environments. The scent is deep and smooth. Burns evenly and lasts long.",
+    "images": ["./assets/images/p24.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "N", "rate": 4, "comment": "Elegant and unique smell."},
+      {"name": "Sara", "rate": 5, "comment": "Very nice and calming."},
+      {"name": "Ali", "rate": 4, "comment": "Good quality."},
+      {"name": "Mona", "rate": 5, "comment": "Love this scent."}
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Musk Candle",
+    "price": 40,
+    "rating": 4.2,
+    "category": "spray",
+    "scent": "anise",
+    "details": "A bold and luxurious musk fragrance that creates a premium atmosphere. This candle is perfect for special occasions. The scent is strong and long-lasting. Burns evenly and smoothly.",
+    "images": ["./assets/images/p25.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "O", "rate": 5, "comment": "Very strong and luxury smell."},
+      {"name": "Sara", "rate": 4, "comment": "Nice but strong."},
+      {"name": "Ali", "rate": 5, "comment": "Perfect for special occasions."},
+      {"name": "Mona", "rate": 4, "comment": "Good quality candle."}
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Amber Candle",
+    "price": 38,
+    "rating": 3.2,
+    "category": "spray",
+    "scent": "cinnamon",
+    "details": "A cozy amber fragrance that brings warmth and comfort to your space. This candle is ideal for relaxing evenings. The scent is smooth and calming. Burns cleanly and lasts long.",
+    "images": ["./assets/images/p26.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "P", "rate": 4, "comment": "Warm and cozy smell."},
+      {"name": "Sara", "rate": 5, "comment": "Perfect for evenings."},
+      {"name": "Ali", "rate": 4, "comment": "Nice scent."},
+      {"name": "Mona", "rate": 5, "comment": "Very relaxing."}
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Patchouli Candle",
+    "price": 35,
+    "rating": 4.8,
+    "category": "spray",
+    "scent": "cedarwood",
+    "details": "A deep earthy fragrance that creates a calm and grounding atmosphere. This candle is perfect for meditation and relaxation. The scent is rich and long-lasting. Burns evenly and safely.",
+    "images": ["./assets/images/p27.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "Q", "rate": 5, "comment": "Very calming and deep scent."},
+      {"name": "Sara", "rate": 4, "comment": "Nice earthy smell."},
+      {"name": "Ali", "rate": 5, "comment": "Perfect for relaxing."},
+      {"name": "Mona", "rate": 4, "comment": "Good quality."}
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Sandalwood Candle",
+    "price": 42,
+    "rating": 4.8,
+    "category": "diffusers",
+    "scent": "cedarwood",
+    "details": "A luxurious sandalwood fragrance that feels smooth and elegant. This candle is perfect for premium spaces. The scent is calming and long-lasting. Burns evenly and cleanly.",
+    "images": ["./assets/images/p28.png", "./assets/images/p2.png","./assets/images/p2.png","./assets/images/p1.png",  "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "R", "rate": 5, "comment": "Very elegant and calming."},
+      {"name": "Sara", "rate": 4, "comment": "Nice woody scent."},
+      {"name": "Ali", "rate": 5, "comment": "Premium quality."},
+      {"name": "Mona", "rate": 4, "comment": "Good product."}
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Cherry Candle",
+    "price": 30,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "berries",
+    "details": "A vibrant cherry fragrance that brings a fun and energetic vibe. This candle is perfect for casual settings. The scent is sweet and noticeable. Burns evenly and lasts long.",
+    "images": ["./assets/images/p29.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "S", "rate": 4, "comment": "Nice sweet scent."},
+      {"name": "Sara", "rate": 5, "comment": "Very fun smell."},
+      {"name": "Ali", "rate": 4, "comment": "Good quality."},
+      {"name": "Mona", "rate": 5, "comment": "Love it."}
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Luxury Gold Candle",
+    "price": 50,
+    "rating": 4.8,
+    "category": "candles",
+    "scent": "bergamot",
+    "details": "A high-end candle with a rich and elegant fragrance designed for luxury experiences. This candle offers a long-lasting burn and premium quality. The scent is smooth and sophisticated.",
+    "images": ["./assets/images/p30.png", "./assets/images/p2.png", "./assets/images/p2.png","./assets/images/p1.png", "./assets/images/p3.png"],
+    "reviews": [
+      {"name": "T", "rate": 5, "comment": "Top quality candle."},
+      {"name": "Sara", "rate": 5, "comment": "Very luxurious feel."},
+      {"name": "Ali", "rate": 4, "comment": "Nice premium scent."},
+      {"name": "Mona", "rate": 5, "comment": "Worth the price."}
+    ]
+  }
+]

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen</title>
+  
+  <link rel="stylesheet" href="./assets/css/shared.css">
+  <link rel="stylesheet" href="./assets/css/home.css">
+  <link rel="stylesheet" href="./assets/css/cart.css">
+</head>
+<body>
+
+  <div id="header-placeholder"></div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img class="hero__bg-img" src="./assets/images/hero.png" alt="">
+      <div class="hero__content">
+        <div class="hero__text">
+          <h1 class="hero__title">Discover Zen Through Fragrance</h1>
+          <p class="hero__desc"> Discover nature-inspired scents and hand-poured candles created for moments of pure relaxation.</p>
+          <a href="products.html" class="hero__btn">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+   <!-- NEW ARRIVALS -->
+<section class="slider-section">
+  <div class="slider-section__inner">
+    <!-- النص على الشمال -->
+    <div class="slider-section__info">
+      <h2 class="slider-section__title">New Arrivals</h2>
+      <p class="slider-section__desc">Discover your next favorite collection</p>
+    </div>
+    <!-- السلايدر -->
+    <div class="slider-section__wrap">
+      <button class="slider-btn" data-dir="prev">
+        <img src="./assets/images/arrow-left.png" alt="">
+      </button>
+      <div class="slider-track" data-track="new-arrivals"></div>
+      <button class="slider-btn" data-dir="next">
+        <img src="./assets/images/arrow-right.png" alt="">
+      </button>
+    </div>
+  </div>
+</section>
+
+    <!-- POPULAR PRODUCTS -->
+    <section class="popular">
+      <h2 class="popular__title">Popular Products</h2>
+      <div class="popular__grid" id="popular-grid"></div>
+    </section>
+
+    <!-- NATURAL -->
+    <section class="natural" id="1">
+      <img class="natural__img" src="./assets/images/natural.png" alt="We Believe in Everything Natural">
+      <div class="natural__content">
+        <h2 class="natural__title">We Believe in Everything Natural</h2>
+        <p class="natural__desc"> " We believe your home should be a place where you can finally relax and breath  Our candles are hand-poured to bring peace and happy vibes into every room you love."</p>
+        <a href="products.html" class="natural__btn">Learn More</a>
+      </div>
+    </section>
+
+    <!-- TIS THE SEASON -->
+<section class="slider-section">
+  <div class="slider-section__inner">
+    <div class="slider-section__info">
+      <h2 class="slider-section__title">'Tis The Season</h2>
+      <p class="slider-section__desc">Every season has a story <br> we captured yours in a scent</p>
+    </div>
+    <div class="slider-section__wrap">
+      <button class="slider-btn" data-dir="prev">
+        <img src="./assets/images/arrow-left.png" alt="">
+      </button>
+      <div class="slider-track" data-track="season"></div>
+      <button class="slider-btn" data-dir="next">
+        <img src="./assets/images/arrow-right.png" alt="">
+      </button>
+    </div>
+  </div>
+</section>
+    <!-- REVIEWS -->
+    <section class="reviews">
+      <h2 class="reviews__title">What Our Customers Are Saying</h2>
+      <div class="reviews__grid">
+
+        <div class="reviews__col" style="display:grid;gap:20px">
+          <article class="review-card">
+            <p class="review-card__text">Amazing experience from start to finish. The website was so easy to navigate, and my order arrived faster than expected. You can really feel the love and care put into every single product. Definitely a returning customer!</p>
+            <div class="review-card__footer">
+              <span class="review-card__author">— Ellie Baldwin</span>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </article>
+          <article class="review-card review-card--with-img">
+            <div class="review-card__top">
+              <img class="review-card__img" src="./assets/images/review3.png" alt="">
+              <p class="review-card__text">These scents are so unique—nothing like the generic stuff you find in malls. There’s a depth to the fragrance that feels very 'high-end.' It’s become my new signature scent and I don't think I can go back to anything else</p>
+            </div>
+            <div class="review-card__footer">
+              <span class="review-card__author">— Jannat Moody</span>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews__col" style="display:grid;gap:20px">
+          <article class="review-card review-card--with-img">
+            <div class="review-card__top">
+              <img class="review-card__img" src="./assets/images/review1.png" alt="">
+              <p class="review-card__text">Finally, a candle that doesn't give me a headache! I love that they use 100% natural wax. It burns so cleanly with zero black smoke. It makes my bedroom smell like a fresh spring morning every single night.</p>
+            </div>
+            <div class="review-card__footer">
+              <span class="review-card__author">— Sam Caldwell</span>
+              <span class="review-card__stars">★★★★☆</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <p class="review-card__text">I am obsessed with the signature fragrance! I get compliments every time I wear it, and the best part is that it lasts all day without being overpowering. You can tell these are made with high-quality, natural oils.</p>
+            <div class="review-card__footer">
+              <span class="review-card__author">— Ellie Baldwin</span>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews__col" style="display:grid;gap:20px">
+          <article class="review-card">
+            <p class="review-card__text">I’ve tried many candles, but this is the first one that actually helps me de-stress after work. The scent is subtle yet fills the entire room perfectly. It truly feels like bringing a piece of 'Zen' into my home. 10/10 would recommend!</p>
+            <div class="review-card__footer">
+              <span class="review-card__author">— Darcy Lee</span>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </article>
+          <article class="review-card review-card--with-img">
+            <div class="review-card__top">
+              <img class="review-card__img" src="./assets/images/review2.png" alt="">
+              <p class="review-card__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam consectetur, ipsum eget ornare porttitor, ligula metus fermentum lacus.</p>
+            </div>
+            <div class="review-card__footer">
+              <span class="review-card__author">— Jannat Moody</span>
+              <span class="review-card__stars">★★★★★</span>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+      <div class="features__grid">
+        <div class="feature">
+          <img class="feature__icon" src="./assets/images/vector1.png" alt="Free Shipping">
+          <h3 class="feature__title">Free Shipping*</h3>
+          <p class="feature__desc">We bring the scent of serenity directly to your doorstep, wherever you are</p>
+        </div>
+        <div class="feature">
+          <img class="feature__icon" src="./assets/images/vector2.png" alt="Secure Payment">
+          <h3 class="feature__title">Secure Payment</h3>
+          <p class="feature__desc">Your privacy is our priority. Shop with total confidence using our encrypted payment gateway</p>
+        </div>
+        <div class="feature">
+          <img class="feature__icon" src="./assets/images/vector3.png" alt="Easy Returns">
+          <h3 class="feature__title">Easy Returns and Exchanges</h3>
+          <p class="feature__desc">Not feeling the Zen? We offer a simple 14-day return policy for your peace of mind</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  
+  <script src="./assets/js/loader.js"></script>
+  <script src="./assets/js/cart.js"></script>
+
+  <script src="./assets/js/home.js"></script>
+
+</body>
+</html>

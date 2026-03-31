@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - Zen</title>
+  <link rel="stylesheet" href="./assets/css/shared.css">
+  <link rel="stylesheet" href="./assets/css/details.css">
+  <link rel="stylesheet" href="./assets/css/cart.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="light-header">
+
+  <div id="header-placeholder"></div>
+
+  <main class="product-container">
+
+    <div class="product-images">
+      <div class="image-wrapper">
+        <img id="mainImage" src="https://via.placeholder.com/600x600?text=Product+Image" alt="Product">
+      </div>
+      <div class="thumbnails" id="thumbnails"></div>
+    </div>
+
+    <div class="product-info">
+      <h1 id="productName">Loading…</h1>
+
+      <div class="rating">
+        <i class="fa-solid fa-star star-icon"></i>
+        <span id="rateValue">0/5</span>
+        <span class="ratings-count text-muted">(0 Ratings)</span>
+      </div>
+
+      <div class="price" id="price">$0</div>
+
+      <div class="actions">
+        <button class="add-cart" id="addCartBtn">
+          <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+        </button>
+        <button class="icon-btn" id="favBtn">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+        <button class="icon-btn" id="shareBtn">
+          <i class="fa-solid fa-share-nodes"></i>
+        </button>
+      </div>
+
+      <div class="delivery-section">
+        <h4>Delivery</h4>
+        <div class="delivery-box">
+          <p><a href="#" class="link-blue">Select location</a> to calculate shipping fee.</p>
+        </div>
+        <div class="return-info">
+          <i class="fa-regular fa-circle-question"></i>
+          <span>30 days free product return/exchange. <a href="#" class="link-blue">Learn more.</a></span>
+        </div>
+      </div>
+
+      <div class="details-section">
+        <h3>Product Details</h3>
+        <ul id="details" class="details-list"></ul>
+      </div>
+
+      <div class="reviews-section">
+        <h3>Ratings &amp; Reviews</h3>
+        <div class="reviews-layout">
+          <div class="reviews-summary">
+            <div class="summary-score">
+              <i class="fa-solid fa-star star-icon"></i>
+              <strong>0</strong><span class="text-muted">/5.0</span>
+            </div>
+            <div class="text-muted small-text">0 Ratings</div>
+          </div>
+          <div class="reviews-list" id="reviews"></div>
+        </div>
+        <a href="#" class="see-all-link">
+          See all reviews <i class="fa-solid fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <section class="related">
+    <h2>Other Products You Might Like</h2>
+    <div class="slider-wrapper">
+      <button class="arrow left" id="prevBtn">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <div class="related-container" id="relatedContainer"></div>
+      <button class="arrow right" id="nextBtn">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </section>
+  
+  <div id="shareToast" class="toast">Link copied to clipboard!</div>
+
+  <!--
+    NOTE: The original #toast element has been removed.
+    cart.js injects #cartToast and handles all notifications.
+    The addCartBtn onclick bug in productdetails.js is fixed by
+    cart.js → fixDetailsAddToCart() which runs in capture phase.
+  -->
+
+  <div id="footer-placeholder"></div>
+
+  <!-- load order is critical: loader → cart → page script -->
+  <script src="./assets/js/loader.js"></script>
+  <script src="./assets/js/cart.js"></script>
+  <script src="./assets/js/productdetails.js"></script>
+
+</body>
+</html>

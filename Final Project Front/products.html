@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen Candles</title>
+  <link rel="stylesheet" href="./assets/css/shared.css">
+  <link rel="stylesheet" href="./assets/css/product.css">
+  <link rel="stylesheet" href="./assets/css/cart.css">
+</head>
+
+<body class="light-header">
+
+  <div id="header-placeholder"></div>
+
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <h3 class="filter-title">Filters</h3>
+      <button id="clearFilters" class="clear-btn">Clear Filters</button>
+
+      <!-- Category -->
+      <div class="filter-section">
+        <h4>Category</h4>
+        <label class="check">
+          <input type="checkbox" class="category-filter" value="all">
+          <span>All Products</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" class="category-filter" value="candles" checked>
+          <span>Candles</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" class="category-filter" value="diffusers">
+          <span>Diffusers</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" class="category-filter" value="spray">
+          <span>Spray</span>
+        </label>
+      </div>
+
+      <hr>
+
+      <!-- Scents -->
+      <div class="filter-section">
+        <h4>Scents</h4>
+        <div class="search-box">
+          <input type="text" placeholder="Search" id="scentSearch">
+        </div>
+        <div class="scents-list" id="scentsList">
+          <label class="check"><input type="checkbox" class="scent-filter" value="anise"> Anise</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="apple"> Apple</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="basil"> Basil</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="bergamot"> Bergamot</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="berries"> Berries</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="cedarwood"> Cedarwood</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="cinnamon"> Cinnamon</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="citrus"> Citrus</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="lavender"> Lavender</label>
+          <label class="check"><input type="checkbox" class="scent-filter" value="lemon"> Lemon</label>
+        </div>
+      </div>
+
+      <hr>
+
+      <!-- Price -->
+      <div class="filter-section">
+        <h4>Price</h4>
+        <div class="price-inputs">
+          <div class="input-box">
+            <label>Minimum</label>
+            <input type="number" id="minPrice" placeholder="$0">
+          </div>
+          <span>-</span>
+          <div class="input-box">
+            <label>Maximum</label>
+            <input type="number" id="maxPrice" placeholder="$1000">
+          </div>
+        </div>
+        <div class="price-range">
+          <label class="check"><input type="checkbox" class="price-range-filter" value="0-15"> $0-$15</label>
+          <label class="check"><input type="checkbox" class="price-range-filter" value="16-30"> $16-$30</label>
+          <label class="check"><input type="checkbox" class="price-range-filter" value="31-45"> $31-$45</label>
+          <label class="check"><input type="checkbox" class="price-range-filter" value="46-60"> $46-$60</label>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <div class="top-bar">
+        <div class="left">
+          <h2 id="pageTitle" style="padding: 15px;">Candles</h2>
+          <select id="sortSelect">
+            <option value="newest">Sort: Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+          <p class="filters" style="padding: 15px;">Filters <span id="filtersCount">0</span></p>
+        </div>
+        <div class="right">
+          <p id="itemsCount" style="padding: 15px;">0 Items</p>
+        </div>
+      </div>
+      <div class="products-grid" id="productsContainer"></div>
+      <div class="pagination" id="pagination"></div>
+    </main>
+
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="./assets/js/loader.js"></script>
+  <script src="./assets/js/cart.js"></script>
+  <script src="./assets/js/product.js"></script>
+
+</body>
+</html>

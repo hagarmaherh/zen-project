@@ -1,0 +1,73 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zen Register</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/register.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <a href="index.html" class="logo">
+           <img src="./assets/images/logo.png" alt="Zen">
+        </a>
+
+        <h1>Create a Zen Account</h1>
+        <p class="desc">
+            Discover candles made for your peaceful moments.</p>
+
+        <form id="registerForm">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Password">
+
+            <div class="checkbox">
+                <input type="checkbox" id="updates" checked>
+                <label for="updates">I want to receive updates about Zen</label>
+            </div>
+
+            <button class="btn">Create an Account</button>
+
+            <div class="or"><span>OR</span></div>
+
+            <button class="google">
+                <img src="https://cdn-icons-png.flaticon.com/512/300/300221.png">
+                Sign Up with Google
+            </button>
+
+            <p class="terms">
+                By signing up, you agree to our 
+                <a href="#">privacy policy</a> and 
+                <a href="#">terms of service</a>
+            </p>
+
+            <p class="login">
+                Already have an account? <a href="signin.html">Log In</a>
+            </p>
+        </form>
+
+    </div>
+
+    <div class="right">
+        <div class="overlay">
+            <h2>Your zen journey starts now.</h2>
+        </div>
+    </div>
+
+</div>
+
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <p id="popupText"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+
+<script src="./assets/js/register.js"></script>
+</body>
+</html>
